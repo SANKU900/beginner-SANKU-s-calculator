@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANKU's Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>SANKU's Calculator</h1>
+
+    <div class="x">
+        <input type="text" id="number1" placeholder="first number" />
+        <select id="operator" aria-label="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">×</option>
+            <option value="/">÷</option>
+        </select>
+        <input type="text" id="number2" placeholder="second number" />
+        <button id="calculate">Calculate</button>
+    </div>
+
+    <div id="result"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
